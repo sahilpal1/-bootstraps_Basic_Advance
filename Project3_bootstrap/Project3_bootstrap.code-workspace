@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../08_Ecommerce_images/images"
+		},
+		{
+			"path": "../08_Ecommerce_images/fonts"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Project3_bootstrap"
+	}
+}
